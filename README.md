@@ -19,7 +19,7 @@ La aplicación fue realizada como parte de una actividad propuesta en clase para
 ## 🛠️ Tecnologías utilizadas
 
 - Java
-- Swing / JavaFX *(según corresponda)*
+- JavaFX
 - IntelliJ IDEA / Eclipse
 
 ## 📂 Estructura del proyecto
